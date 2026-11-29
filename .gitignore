@@ -1,0 +1,7 @@
+clean_fake_news_data.csv
+trained_models/K_Nearest_Neighbors_model.pkl
+trained_models/Random_Forest_model.pkl
+__pycache__/
+.ipynb_checkpoints/
+Fake.csv
+True.csv
